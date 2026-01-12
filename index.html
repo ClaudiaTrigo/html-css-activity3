@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biopic</title>
+    <meta name="author" content="Claudia Trigo">
+    <meta name="description" content="Pàgina d'Index de la Web Biopic">
+    <link rel="shortcut icon" href="img/favicon.png" type="image/png">
+    <link rel="stylesheet" href="css/estils.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="img/logo-biopic-archive.svg" alt="Biopic Archive - Tornar a l'inici">
+        </a>
+        <nav> 
+            <a href="cataleg.html" aria-label="Enllaç per dirigir-se a la pàgina del catàleg" class="link_header primero">
+                Catàleg
+            </a>
+            <a href="blog.html" aria-label="Enllaç per dirigir-se a la pàgina del blog" class="link_header">
+                Blog
+            </a>
+        </nav>
+
+    </header>
+
+    <main>
+        <h1 class="index_title">Biopic Archive</h1>
+        <p class="intro">L'arxiu definitiu per descobrir <i class="italic_serif">biopics</i>: històries autèntiques que mereixen ser explicades.</p>  
+
+        <section class="destacada">
+            <div class="film_info">
+                <h2>Història destacada</h2>
+                <div class="film_section">
+                    <i lang="en">Oppenheimer</i><p>(2023)</p>
+                </div>
+                <p>La vida del físic darrere del project Manhattan</p>
+                <a href="" class="button">Vegeu fitxa completa</a>
+            </div>
+            <iframe 
+                width="680" 
+                height="382" 
+                src="https://www.youtube.com/embed/bK6ldnjE3Y0" 
+                title="Oppenheimer (2023) - Tràiler" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                referrerpolicy="strict-origin-when-cross-origin" 
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <section class="categories_section">
+            <h2>Explora per categories</h2>
+            <ul class="categories_list">
+                <li>
+                    <a href="cataleg.html#peliculas" class="link">
+                        <img src="img/icon-films.svg" alt="Icona d'enllaç a les pel·lícules">
+                        <span>Pel·lícules</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="cataleg.html#series" class="link">
+                        <img src="img/icon-series.svg" alt="Icona d'enllaç a les series">
+                        <span>Sèries</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="cataleg.html#documentals" class="link">
+                        <img src="img/icon-docs.svg" alt="Icona d'enllaç als documentals">
+                        <span>Documentals</span>
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer_column">
+            <p>Butlletí electrònic: totes les novetats a la teva safata d'entrada</p>
+            <form class="newsletter_form">
+                <div class="input_group">
+                    <label for="email" class="visually-hidden">Correu electrònic</label>
+                    <input type="email" id="email" name="email" placeholder="El teu correu">
+                </div>
+                <div class="checkbox_group">
+                    <input type="checkbox" id="accept" name="accept" required>
+                    <label for="accept">En subscriure'm, accepto rebre el butlletí de Biopic Archive i declaro que he llegit i accepto la seva <a href="" class="link">política de privacitat</a></label>
+                </div>
+                <button type="submit">Subscriu-me</button>
+            </form>
+        </div>
+
+        <div class="footer_column middle_column">
+            <ul>
+                <li><a href="" class="link">Sobre nosaltres</a></li>
+                <li><a href="" class="link">Contacte</a></li>
+            </ul>
+            <ul>
+                <li><a href="" class="link">Política de privacitat</a></li>
+                <li><a href="" class="link">Política de <i lang="en">cookies</i></a></li>
+                <li><a href="" class="link">Avís legal</a></li>
+            </ul>
+        </div>
+
+        <div class="footer_column right_column">
+            <ul>
+                <li><a href="" class="link">Instagram</a></li>
+                <li><a href="" class="link">TikTok</a></li>
+                <li><a href="" class="link">X</a></li>
+            </ul>
+            <div class="credits">
+                <p><abbr title="Universitat Oberta de Catalunya">UOC</abbr>, 2025-2026. <abbr title="HyperText Markup Language">HTML</abbr> i <abbr title="Cascading Style Sheets">CSS</abbr></p>
+                <p>Clàudia Trigo Joaquin</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
